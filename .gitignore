@@ -39,3 +39,23 @@
 
 # debug information files
 *.dwo
+
+# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+credentials.*
+secrets.*
+
+# VS build artifacts
+x64/
+x86/
+Debug/
+Release/
+.vs/
+*.user
